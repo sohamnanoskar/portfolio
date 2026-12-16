@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Soham Nanoskar portfolio</title>
-<meta name="claude:search" content="Portfolio website of Soham Nanoskar, a Power Platform Developer in Mumbai. Opens with a working sample purchase request app where a visitor adds rows, submits and approves, followed by experience, projects, skills and contact details. Plum header on white.">
+<meta name="claude:search" content="Portfolio website of Soham Nanoskar, a Power Platform Developer in Mumbai. Opens with a short introduction, followed by experience, projects, skills and contact details. Plum header on white.">
 <meta name="description" content="Soham Nanoskar is a Power Platform Developer in Mumbai who builds Power Apps, Power Automate flows and SharePoint Online solutions.">
 <meta property="og:title" content="Soham Nanoskar, Power Platform Developer">
 <meta property="og:description" content="Power Apps, Power Automate and SharePoint Online solutions.">
@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#1b121b);--ink:light-dark(#241a24,#f4ecf3);--soft:light-dark(#655a65,#b9a9b8);--line:light-dark(#ddd3dc,#463646);--plum:#611f61;--tint:light-dark(#f5e9f3,#2a1b2a);--link:light-dark(#742774,#e3a6df);--ok:light-dark(#11693a,#7fd6a2);--no:light-dark(#a8261c,#ffa79f);--panel:light-dark(#fff,#241824)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b121b);--ink:light-dark(#241a24,#f4ecf3);--soft:light-dark(#655a65,#b9a9b8);--line:light-dark(#ddd3dc,#463646);--plum:#611f61;--tint:light-dark(#f5e9f3,#2a1b2a);--link:light-dark(#742774,#e3a6df)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
@@ -33,32 +33,13 @@ section{padding-block:clamp(44px,6vw,76px)}
 .top nav{display:flex;flex-wrap:wrap;gap:2px 22px;align-items:center;padding-block:16px}
 .top nav a{color:#fff;text-decoration:none;padding:10px 0;font-size:16px}.top nav a:hover{text-decoration:underline}
 .top nav b{margin-right:auto;font-weight:700}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,72px);align-items:center;padding-top:clamp(28px,5vw,64px)}
-h1{font-size:clamp(36px,5.2vw,54px);font-weight:700;letter-spacing:-.02em}
-.hero p{margin-top:18px;max-width:34em;color:#f3e3f1}
+.hero{padding-top:clamp(36px,7vw,96px);padding-bottom:clamp(8px,3vw,40px)}
+h1{font-size:clamp(38px,6.6vw,76px);line-height:1.06;max-width:15em;font-weight:700;letter-spacing:-.02em}
+.hero p{margin-top:24px;max-width:36em;font-size:clamp(17px,1.6vw,20px);color:#f3e3f1}
 .act{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .act a{padding:11px 20px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid #fff;color:#fff}
 .act a:first-child{background:#fff;color:#611f61}.act a:hover{text-decoration:underline}
-.app{background:var(--panel);color:var(--ink);border-radius:8px;overflow:hidden;box-shadow:0 18px 40px #2a0a2a66}
-.app header{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:14px 18px;background:var(--tint);font-weight:700}
-.app header span{font-size:15px;font-weight:600}
-.app .in{padding:16px 18px 18px}
-.row{display:grid;grid-template-columns:minmax(0,1fr) 62px 96px 44px;gap:8px;margin-bottom:8px}
-.row.h{font-size:14px;color:var(--soft);margin-bottom:4px}
-.app input{width:100%;height:44px;padding:0 10px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);font-size:16px}
-.app input:disabled{opacity:.75}
-.app button{min-height:44px;border-radius:4px;border:1px solid var(--line);background:none;color:var(--ink);font-weight:600;font-size:16px;padding:0 14px;cursor:pointer}
-.app button:hover:not(:disabled){background:var(--tint)}.app button:disabled{opacity:.4;cursor:default}
-.app .del{padding:0;font-size:20px}
-.app .go{background:var(--plum);border-color:var(--plum);color:#fff}.app .go:hover:not(:disabled){background:#7a2b7a}
-.foot{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:12px}
-.lv{list-style:none;padding:0;margin-top:14px;border-top:1px solid var(--line)}
-.lv li{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;min-height:56px;border-bottom:1px solid var(--line);padding-block:5px}
-.lv li>span:first-child{margin-right:auto}
-.ok{color:var(--ok);font-weight:600}.no{color:var(--no);font-weight:600}.wait{color:var(--soft)}
-.cap{font-size:15px;margin-top:12px;color:#f3e3f1}
-@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:520px){.top nav b{width:100%}.row{grid-template-columns:minmax(0,1fr) 42px 62px 36px;gap:6px}.app input{padding:0 7px}.app input::-webkit-inner-spin-button{display:none}}
+@media(max-width:520px){.top nav b{width:100%}}
 </style>
 <div class="top"><div class="wrap">
 <nav aria-label="Main"><b>Soham Nanoskar</b><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
@@ -67,17 +48,6 @@ h1{font-size:clamp(36px,5.2vw,54px);font-weight:700;letter-spacing:-.02em}
 <h1>I build Power Apps that replace forms and approval emails.</h1>
 <p>I'm a Power Platform Developer in Mumbai with 3+ years of experience in Power Apps, Power Automate and SharePoint Online. I have worked on 50+ projects and moved 20 InfoPath forms to Power Apps.</p>
 <div class="act"><a href="#contact">Contact me</a><a href="Soham_Nanoskar_Resume.pdf">View resume</a></div>
-</div>
-<div>
-<div class="app" aria-label="Sample purchase request app">
-<header>Purchase request <span id="st" role="status"></span></header>
-<div class="in">
-<div class="row h" aria-hidden="true"><span>Item</span><span>Qty</span><span>Price (₹)</span><span></span></div>
-<div id="rows"></div>
-<div class="foot"><button id="add" type="button">Add row</button><strong id="tot"></strong><button id="sub" class="go" type="button">Submit</button></div>
-<ul class="lv" id="lv"></ul>
-</div></div>
-<p class="cap">Try it: add rows, submit, then approve or reject. This is a small web demo with sample data, showing the kind of app I build in Power Apps.</p>
 </div>
 </div></div></div>
 
@@ -150,35 +120,4 @@ dt{font-weight:700}dd{margin:0}
 <div class="ways"><a href="mailto:sohamnanoskar@gmail.com">sohamnanoskar@gmail.com</a><a href="https://www.linkedin.com/in/sohamnanoskar">LinkedIn</a><a href="https://github.com/sohamnanoskar">GitHub</a></div>
 </div></footer>
 
-<script>
-{
-const $=i=>document.getElementById(i), names=['Team lead','Finance','Director'];
-const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-let items,level,state;
-const total=()=>items.reduce((a,x)=>a+(+x.q||0)*(+x.p||0),0);
-function sum(){ $('tot').textContent='Total ₹'+total().toLocaleString('en-IN'); $('sub').disabled=state==='draft'&&!items.some(x=>x.n.trim()&&+x.q>0&&+x.p>0); }
-function draw(){
-  const lock=state!=='draft';
-  $('rows').innerHTML=items.map((x,i)=>`<div class="row"><input id="n${i}" aria-label="Item ${i+1} name" value="${esc(x.n)}" ${lock?'disabled':''}><input id="q${i}" type="number" min="1" aria-label="Item ${i+1} quantity" value="${esc(x.q)}" ${lock?'disabled':''}><input id="p${i}" type="number" min="0" aria-label="Item ${i+1} price" value="${esc(x.p)}" ${lock?'disabled':''}><button type="button" class="del" data-d="${i}" aria-label="Remove item ${i+1}" ${lock||items.length<2?'disabled':''}>×</button></div>`).join('');
-  $('st').textContent={draft:'Draft',open:'Waiting for '+names[level],done:'Approved',rejected:'Rejected'}[state];
-  $('st').className=state==='done'?'ok':state==='rejected'?'no':'wait';
-  $('add').disabled=lock||items.length>4;
-  $('sub').textContent=lock?'Start again':'Submit';
-  $('lv').innerHTML=names.map((n,i)=>{
-    let r='<span class="wait">Not started</span>';
-    if(state==='done'||(lock&&i<level))r='<span class="ok">Approved</span>';
-    else if(state==='rejected'&&i===level)r='<span class="no">Rejected</span>';
-    else if(state==='open'&&i===level)r='<button type="button" data-a="0">Reject</button><button type="button" class="go" data-a="1">Approve</button>';
-    return `<li><span>${n}</span>${r}</li>`}).join('');
-  sum();
-}
-function reset(){items=[{n:'Laptop stand',q:4,p:1200},{n:'Wireless mouse',q:4,p:650}];level=0;state='draft';draw()}
-$('rows').addEventListener('input',e=>{const k=e.target.id[0],i=+e.target.id.slice(1);items[i][k]=e.target.value;sum()});
-$('rows').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(b){items.splice(+b.dataset.d,1);draw();$('add').focus()}});
-$('add').addEventListener('click',()=>{items.push({n:'',q:1,p:''});draw();$('n'+(items.length-1)).focus()});
-$('sub').addEventListener('click',()=>{if(state==='draft'){state='open';draw()}else reset()});
-$('lv').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;if(b.dataset.a==='0')state='rejected';else if(++level===names.length)state='done';draw();($('lv').querySelector('.go')||$('sub')).focus()});
-reset();
-}
-</script>
 </body></html>
