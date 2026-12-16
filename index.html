@@ -7,7 +7,7 @@
 <meta name="description" content="Soham Nanoskar is a Power Platform Developer in Mumbai. Power Apps, Power Automate and SharePoint Online solutions with approvals, permissions and Dev, QA and Production releases.">
 <link rel="canonical" href="https://sohamnanoskar.vercel.app/">
 <meta property="og:title" content="Soham Nanoskar, Power Platform Developer">
-<meta property="og:description" content="Power Apps, Power Automate and SharePoint Online. 3+ years of experience, based in Mumbai.">
+<meta property="og:description" content="Power Apps, Power Automate, SharePoint Online and AI Builder. 3+ years of experience, based in Mumbai.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sohamnanoskar.vercel.app/">
 <meta property="og:image" content="https://sohamnanoskar.vercel.app/preview.png">
@@ -50,7 +50,7 @@ h1{font-size:clamp(38px,6.6vw,78px);line-height:1.05;font-weight:700;letter-spac
 .do ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 48px}
 .do li p{margin-top:8px;color:var(--soft)}
 
-#projects{background:var(--tint)}
+#ai,#projects{background:var(--tint)}
 .lead{background:var(--plum);color:#fff;border-radius:10px;padding:clamp(24px,4vw,48px);margin-top:36px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px 64px}
 .lead h3{font-size:clamp(25px,2.8vw,33px)}.lead p{margin-top:14px;color:var(--pale)}
 .lead ul{list-style:none;padding:0;align-self:center}.lead li{padding-block:13px;border-top:1px solid #8d588d}.lead li:first-child{border-top:0}
@@ -69,23 +69,24 @@ h1{font-size:clamp(38px,6.6vw,78px);line-height:1.05;font-weight:700;letter-spac
 footer{background:var(--plum);color:#fff;padding-block:clamp(52px,7vw,96px) 40px}
 footer p{margin-top:14px;max-width:52ch;color:var(--pale);font-size:19px}
 .mail{display:inline-block;margin-top:26px;color:#fff;font-weight:700;font-size:clamp(20px,3.6vw,36px);letter-spacing:-.01em;overflow-wrap:anywhere}
+footer .alt{font-size:16px;margin-top:10px}.alt a{color:#fff}
 .ways{display:flex;flex-wrap:wrap;gap:6px 30px;margin-top:26px;padding-top:20px;border-top:1px solid #8d588d}
 .ways a{color:#fff;padding-block:8px;font-weight:600}
 
 @media(max-width:820px){.do,.lead,.case,.job,.sk div{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){.do ul{grid-template-columns:minmax(0,1fr);gap:26px}.bar nav{flex-wrap:wrap;gap:0 20px;padding-block:8px}.bar b{width:100%}.bar a{padding-block:8px}html{scroll-padding-top:96px}.nums dl div{padding:22px 12px 24px 0}.nums dt{font-size:15px}}
+@media(max-width:560px){.do ul{grid-template-columns:minmax(0,1fr);gap:26px}.bar nav{flex-wrap:wrap;gap:0 16px;padding-block:8px}.bar b{width:100%}.bar a{padding-block:8px}html{scroll-padding-top:96px}.nums dl div{padding:22px 12px 24px 0}.nums dt{font-size:15px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{header.bar,.act{display:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="bar"><div class="wrap"><nav aria-label="Main"><b>Soham Nanoskar</b><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></div></header>
+<header class="bar"><div class="wrap"><nav aria-label="Main"><b>Soham Nanoskar</b><a href="#ai">AI</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></div></header>
 
 <div class="hero">
 <div class="wrap">
 <h1>I build Power Apps that replace forms and approval emails.</h1>
-<p>I'm a Power Platform Developer in Mumbai. I work with Power Apps, Power Automate and SharePoint Online, and I'm currently a Software Developer at Sri &amp; Sri Inc.</p>
+<p>I'm a Power Platform Developer in Mumbai. I work with Power Apps, Power Automate, SharePoint Online and AI Builder, and I use agentic AI to develop faster. I'm currently a Software Developer at Sri &amp; Sri Inc.</p>
 <div class="act"><a href="#contact">Contact me</a><a href="Soham_Nanoskar_Resume.pdf">View resume</a></div>
 </div>
 <div class="nums"><div class="wrap"><dl>
@@ -96,6 +97,14 @@ footer p{margin-top:14px;max-width:52ch;color:var(--pale);font-size:19px}
 </div>
 
 <main id="main">
+<section id="ai"><div class="wrap do">
+<h2>AI in my Power Platform work</h2>
+<ul>
+<li><h3>AI Builder in apps and flows</h3><p>I add AI to Power Apps and Power Automate with custom prompts. Each prompt has set inputs and a fixed output format, so the app or flow can use the answer.</p></li>
+<li><h3>Agentic AI for development</h3><p>I use Claude Code in VS Code as a coding agent to write, fix and improve Power Apps code. I review and test every change before it is used.</p></li>
+</ul>
+</div></section>
+
 <section id="work"><div class="wrap do">
 <h2>What I can do for your team</h2>
 <ul>
@@ -133,10 +142,11 @@ footer p{margin-top:14px;max-width:52ch;color:var(--pale);font-size:19px}
 <section id="skills"><div class="wrap">
 <h2>Skills and education</h2>
 <dl class="sk">
-<div><dt>Power Platform</dt><dd>Power Apps (canvas), Power Automate, Power Fx, AI Builder, solutions, environment variables</dd></div>
+<div><dt>Power Platform</dt><dd>Power Apps (canvas), Power Automate, Power Fx, solutions, environment variables</dd></div>
+<div><dt>AI</dt><dd>AI Builder, AI Hub prompts, agentic development with Claude Code, Copilot Studio</dd></div>
 <div><dt>Microsoft 365</dt><dd>SharePoint Online, Microsoft Graph API, Microsoft Teams</dd></div>
 <div><dt>Programming</dt><dd>SQL, Python, Django, JavaScript, jQuery, HTML, CSS, MongoDB</dd></div>
-<div><dt>Tools</dt><dd>Visual Studio Code, Claude Code, Copilot Studio</dd></div>
+<div><dt>Tools</dt><dd>Visual Studio Code, NotebookLM</dd></div>
 <div><dt>Education</dt><dd>BSc in Information Technology, University of Mumbai, 2025. CGPA 8.22</dd></div>
 <div><dt>Certification</dt><dd>Claude Code in Action, Anthropic</dd></div>
 </dl></div></section>
@@ -145,7 +155,8 @@ footer p{margin-top:14px;max-width:52ch;color:var(--pale);font-size:19px}
 <footer id="contact"><div class="wrap">
 <h2>Have a form or process to replace?</h2>
 <p>I'm open to full-time and contract work: remote, hybrid or onsite in Mumbai.</p>
-<a class="mail" href="mailto:sohamnanoskar@gmail.com">sohamnanoskar@gmail.com</a>
+<a class="mail" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sohamnanoskar@gmail.com&amp;su=Power%20Platform%20opportunity">sohamnanoskar@gmail.com</a>
+<p class="alt">Opens a new message in Gmail. Not using Gmail? <a href="mailto:sohamnanoskar@gmail.com?subject=Power%20Platform%20opportunity">Open your mail app</a></p>
 <div class="ways"><a href="https://www.linkedin.com/in/sohamnanoskar">LinkedIn</a><a href="https://github.com/sohamnanoskar">GitHub</a><a href="Soham_Nanoskar_Resume.pdf">Resume (PDF)</a></div>
 </div></footer>
 </body></html>
